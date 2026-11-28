@@ -21,8 +21,7 @@ CCPA
 Client operates across all 50 U.S. states including California
 ISO 27001
 Policy structure aligned to information security management standards
-SOC 2
-Trust service criteria informed access control and audit policies
+
 
 
 
@@ -111,7 +110,7 @@ The AI Customer Interaction Policy is particularly notable — most organization
 
 Key skills demonstrated:
 
-Multi-framework compliance mapping (GDPR, CCPA, ISO 27001, SOC 2)
+Multi-framework compliance mapping (GDPR, CCPA, ISO 27001)
 Policy authorship for regulated data environments
 Incident response procedure design
 Vendor risk and third-party access governance
@@ -120,7 +119,7 @@ Access control and least privilege policy design
 
 
 Why Healthcare Professionals Bring Value to GRC
-Ten years working in a HIPAA-regulated hospital environment means understanding what it looks like when policies fail in practice — medication errors from access control gaps, PHI exposure from unclear acceptable use boundaries, vendor breaches from inadequate third-party controls. That operational context makes policy writing more grounded than purely academic GRC work.
+Twelve years working in a HIPAA-regulated hospital environment means understanding what it looks like when policies fail in practice — medication errors from access control gaps, PHI exposure from unclear acceptable use boundaries, vendor breaches from inadequate third-party controls. That operational context makes policy writing more grounded than purely academic GRC work.
 
 
 
